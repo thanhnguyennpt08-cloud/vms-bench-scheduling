@@ -1,0 +1,482 @@
+{
+  "tier1_short": {
+    "instance": {
+      "instance_id": "bench_tier1_short_2026",
+      "tier": "tier1_short",
+      "max_resource_capacity": 6,
+      "horizon": 20,
+      "tasks": [
+        {
+          "task_id": "T0",
+          "duration": 2,
+          "earliest_start": 0,
+          "deadline": 4,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": [
+            "T2"
+          ]
+        },
+        {
+          "task_id": "T1",
+          "duration": 5,
+          "earliest_start": 2,
+          "deadline": 12,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T2",
+          "duration": 5,
+          "earliest_start": 8,
+          "deadline": 19,
+          "resource_demand": 3,
+          "dependencies": [
+            "T0",
+            "T1"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T3",
+          "duration": 5,
+          "earliest_start": 0,
+          "deadline": 9,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T4",
+          "duration": 2,
+          "earliest_start": 2,
+          "deadline": 8,
+          "resource_demand": 2,
+          "dependencies": [],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T5",
+          "duration": 2,
+          "earliest_start": 5,
+          "deadline": 13,
+          "resource_demand": 3,
+          "dependencies": [
+            "T1"
+          ],
+          "cooldown_with": []
+        }
+      ]
+    },
+    "prompt": "Solve the following multi-constraint scheduling problem. Return ONLY a valid JSON object mapping each task_id to an integer start_time.\n\nInstance Spec:\n{\n  \"instance_id\": \"bench_tier1_short_2026\",\n  \"tier\": \"tier1_short\",\n  \"max_resource_capacity\": 6,\n  \"horizon\": 20,\n  \"tasks\": [\n    {\n      \"task_id\": \"T0\",\n      \"duration\": 2,\n      \"earliest_start\": 0,\n      \"deadline\": 4,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T2\"\n      ]\n    },\n    {\n      \"task_id\": \"T1\",\n      \"duration\": 5,\n      \"earliest_start\": 2,\n      \"deadline\": 12,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T2\",\n      \"duration\": 5,\n      \"earliest_start\": 8,\n      \"deadline\": 19,\n      \"resource_demand\": 3,\n      \"dependencies\": [\n        \"T0\",\n        \"T1\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T3\",\n      \"duration\": 5,\n      \"earliest_start\": 0,\n      \"deadline\": 9,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T4\",\n      \"duration\": 2,\n      \"earliest_start\": 2,\n      \"deadline\": 8,\n      \"resource_demand\": 2,\n      \"dependencies\": [],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T5\",\n      \"duration\": 2,\n      \"earliest_start\": 5,\n      \"deadline\": 13,\n      \"resource_demand\": 3,\n      \"dependencies\": [\n        \"T1\"\n      ],\n      \"cooldown_with\": []\n    }\n  ]\n}"
+  },
+  "tier2_medium": {
+    "instance": {
+      "instance_id": "bench_tier2_medium_2026",
+      "tier": "tier2_medium",
+      "max_resource_capacity": 8,
+      "horizon": 28,
+      "tasks": [
+        {
+          "task_id": "T0",
+          "duration": 5,
+          "earliest_start": 2,
+          "deadline": 11,
+          "resource_demand": 2,
+          "dependencies": [],
+          "cooldown_with": [
+            "T6"
+          ]
+        },
+        {
+          "task_id": "T1",
+          "duration": 5,
+          "earliest_start": 0,
+          "deadline": 11,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T2",
+          "duration": 5,
+          "earliest_start": 0,
+          "deadline": 9,
+          "resource_demand": 2,
+          "dependencies": [],
+          "cooldown_with": [
+            "T9"
+          ]
+        },
+        {
+          "task_id": "T3",
+          "duration": 2,
+          "earliest_start": 0,
+          "deadline": 8,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": [
+            "T5",
+            "T6"
+          ]
+        },
+        {
+          "task_id": "T4",
+          "duration": 2,
+          "earliest_start": 4,
+          "deadline": 11,
+          "resource_demand": 3,
+          "dependencies": [
+            "T1"
+          ],
+          "cooldown_with": [
+            "T9"
+          ]
+        },
+        {
+          "task_id": "T5",
+          "duration": 4,
+          "earliest_start": 6,
+          "deadline": 15,
+          "resource_demand": 3,
+          "dependencies": [
+            "T1",
+            "T4"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T6",
+          "duration": 5,
+          "earliest_start": 6,
+          "deadline": 19,
+          "resource_demand": 4,
+          "dependencies": [
+            "T1",
+            "T4"
+          ],
+          "cooldown_with": [
+            "T9"
+          ]
+        },
+        {
+          "task_id": "T7",
+          "duration": 5,
+          "earliest_start": 9,
+          "deadline": 21,
+          "resource_demand": 4,
+          "dependencies": [
+            "T4"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T8",
+          "duration": 4,
+          "earliest_start": 13,
+          "deadline": 22,
+          "resource_demand": 4,
+          "dependencies": [
+            "T7"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T9",
+          "duration": 5,
+          "earliest_start": 16,
+          "deadline": 25,
+          "resource_demand": 2,
+          "dependencies": [
+            "T7"
+          ],
+          "cooldown_with": [
+            "T11"
+          ]
+        },
+        {
+          "task_id": "T10",
+          "duration": 4,
+          "earliest_start": 1,
+          "deadline": 10,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T11",
+          "duration": 5,
+          "earliest_start": 1,
+          "deadline": 12,
+          "resource_demand": 2,
+          "dependencies": [],
+          "cooldown_with": []
+        }
+      ]
+    },
+    "prompt": "Solve the following multi-constraint scheduling problem. Return ONLY a valid JSON object mapping each task_id to an integer start_time.\n\nInstance Spec:\n{\n  \"instance_id\": \"bench_tier2_medium_2026\",\n  \"tier\": \"tier2_medium\",\n  \"max_resource_capacity\": 8,\n  \"horizon\": 28,\n  \"tasks\": [\n    {\n      \"task_id\": \"T0\",\n      \"duration\": 5,\n      \"earliest_start\": 2,\n      \"deadline\": 11,\n      \"resource_demand\": 2,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T6\"\n      ]\n    },\n    {\n      \"task_id\": \"T1\",\n      \"duration\": 5,\n      \"earliest_start\": 0,\n      \"deadline\": 11,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T2\",\n      \"duration\": 5,\n      \"earliest_start\": 0,\n      \"deadline\": 9,\n      \"resource_demand\": 2,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T9\"\n      ]\n    },\n    {\n      \"task_id\": \"T3\",\n      \"duration\": 2,\n      \"earliest_start\": 0,\n      \"deadline\": 8,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T5\",\n        \"T6\"\n      ]\n    },\n    {\n      \"task_id\": \"T4\",\n      \"duration\": 2,\n      \"earliest_start\": 4,\n      \"deadline\": 11,\n      \"resource_demand\": 3,\n      \"dependencies\": [\n        \"T1\"\n      ],\n      \"cooldown_with\": [\n        \"T9\"\n      ]\n    },\n    {\n      \"task_id\": \"T5\",\n      \"duration\": 4,\n      \"earliest_start\": 6,\n      \"deadline\": 15,\n      \"resource_demand\": 3,\n      \"dependencies\": [\n        \"T1\",\n        \"T4\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T6\",\n      \"duration\": 5,\n      \"earliest_start\": 6,\n      \"deadline\": 19,\n      \"resource_demand\": 4,\n      \"dependencies\": [\n        \"T1\",\n        \"T4\"\n      ],\n      \"cooldown_with\": [\n        \"T9\"\n      ]\n    },\n    {\n      \"task_id\": \"T7\",\n      \"duration\": 5,\n      \"earliest_start\": 9,\n      \"deadline\": 21,\n      \"resource_demand\": 4,\n      \"dependencies\": [\n        \"T4\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T8\",\n      \"duration\": 4,\n      \"earliest_start\": 13,\n      \"deadline\": 22,\n      \"resource_demand\": 4,\n      \"dependencies\": [\n        \"T7\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T9\",\n      \"duration\": 5,\n      \"earliest_start\": 16,\n      \"deadline\": 25,\n      \"resource_demand\": 2,\n      \"dependencies\": [\n        \"T7\"\n      ],\n      \"cooldown_with\": [\n        \"T11\"\n      ]\n    },\n    {\n      \"task_id\": \"T10\",\n      \"duration\": 4,\n      \"earliest_start\": 1,\n      \"deadline\": 10,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T11\",\n      \"duration\": 5,\n      \"earliest_start\": 1,\n      \"deadline\": 12,\n      \"resource_demand\": 2,\n      \"dependencies\": [],\n      \"cooldown_with\": []\n    }\n  ]\n}"
+  },
+  "tier3_long": {
+    "instance": {
+      "instance_id": "bench_tier3_long_2026",
+      "tier": "tier3_long",
+      "max_resource_capacity": 10,
+      "horizon": 26,
+      "tasks": [
+        {
+          "task_id": "T0",
+          "duration": 5,
+          "earliest_start": 0,
+          "deadline": 10,
+          "resource_demand": 4,
+          "dependencies": [],
+          "cooldown_with": [
+            "T9",
+            "T17",
+            "T18",
+            "T19"
+          ]
+        },
+        {
+          "task_id": "T1",
+          "duration": 2,
+          "earliest_start": 0,
+          "deadline": 9,
+          "resource_demand": 2,
+          "dependencies": [],
+          "cooldown_with": [
+            "T13"
+          ]
+        },
+        {
+          "task_id": "T2",
+          "duration": 2,
+          "earliest_start": 0,
+          "deadline": 5,
+          "resource_demand": 2,
+          "dependencies": [],
+          "cooldown_with": [
+            "T12",
+            "T18",
+            "T19"
+          ]
+        },
+        {
+          "task_id": "T3",
+          "duration": 4,
+          "earliest_start": 0,
+          "deadline": 9,
+          "resource_demand": 5,
+          "dependencies": [],
+          "cooldown_with": [
+            "T13",
+            "T19"
+          ]
+        },
+        {
+          "task_id": "T4",
+          "duration": 5,
+          "earliest_start": 0,
+          "deadline": 10,
+          "resource_demand": 3,
+          "dependencies": [],
+          "cooldown_with": [
+            "T16"
+          ]
+        },
+        {
+          "task_id": "T5",
+          "duration": 5,
+          "earliest_start": 2,
+          "deadline": 12,
+          "resource_demand": 5,
+          "dependencies": [],
+          "cooldown_with": [
+            "T18"
+          ]
+        },
+        {
+          "task_id": "T6",
+          "duration": 4,
+          "earliest_start": 0,
+          "deadline": 9,
+          "resource_demand": 4,
+          "dependencies": [],
+          "cooldown_with": [
+            "T7",
+            "T12",
+            "T16",
+            "T18"
+          ]
+        },
+        {
+          "task_id": "T7",
+          "duration": 5,
+          "earliest_start": 2,
+          "deadline": 15,
+          "resource_demand": 5,
+          "dependencies": [
+            "T3"
+          ],
+          "cooldown_with": [
+            "T14",
+            "T19"
+          ]
+        },
+        {
+          "task_id": "T8",
+          "duration": 4,
+          "earliest_start": 0,
+          "deadline": 9,
+          "resource_demand": 4,
+          "dependencies": [],
+          "cooldown_with": [
+            "T10",
+            "T16",
+            "T18"
+          ]
+        },
+        {
+          "task_id": "T9",
+          "duration": 5,
+          "earliest_start": 6,
+          "deadline": 13,
+          "resource_demand": 3,
+          "dependencies": [
+            "T1"
+          ],
+          "cooldown_with": [
+            "T16",
+            "T17"
+          ]
+        },
+        {
+          "task_id": "T10",
+          "duration": 2,
+          "earliest_start": 4,
+          "deadline": 14,
+          "resource_demand": 4,
+          "dependencies": [
+            "T8"
+          ],
+          "cooldown_with": [
+            "T15"
+          ]
+        },
+        {
+          "task_id": "T11",
+          "duration": 4,
+          "earliest_start": 0,
+          "deadline": 8,
+          "resource_demand": 5,
+          "dependencies": [],
+          "cooldown_with": [
+            "T13",
+            "T15",
+            "T16",
+            "T17"
+          ]
+        },
+        {
+          "task_id": "T12",
+          "duration": 4,
+          "earliest_start": 7,
+          "deadline": 19,
+          "resource_demand": 5,
+          "dependencies": [
+            "T10"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T13",
+          "duration": 5,
+          "earliest_start": 5,
+          "deadline": 14,
+          "resource_demand": 4,
+          "dependencies": [
+            "T1",
+            "T8"
+          ],
+          "cooldown_with": [
+            "T15",
+            "T16"
+          ]
+        },
+        {
+          "task_id": "T14",
+          "duration": 4,
+          "earliest_start": 0,
+          "deadline": 6,
+          "resource_demand": 5,
+          "dependencies": [],
+          "cooldown_with": [
+            "T16"
+          ]
+        },
+        {
+          "task_id": "T15",
+          "duration": 4,
+          "earliest_start": 10,
+          "deadline": 21,
+          "resource_demand": 3,
+          "dependencies": [
+            "T6",
+            "T9"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T16",
+          "duration": 5,
+          "earliest_start": 12,
+          "deadline": 25,
+          "resource_demand": 2,
+          "dependencies": [
+            "T4",
+            "T8",
+            "T12",
+            "T10"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T17",
+          "duration": 2,
+          "earliest_start": 10,
+          "deadline": 19,
+          "resource_demand": 4,
+          "dependencies": [
+            "T11",
+            "T9"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T18",
+          "duration": 5,
+          "earliest_start": 14,
+          "deadline": 22,
+          "resource_demand": 5,
+          "dependencies": [
+            "T17"
+          ],
+          "cooldown_with": []
+        },
+        {
+          "task_id": "T19",
+          "duration": 5,
+          "earliest_start": 10,
+          "deadline": 21,
+          "resource_demand": 2,
+          "dependencies": [
+            "T10"
+          ],
+          "cooldown_with": []
+        }
+      ]
+    },
+    "prompt": "Solve the following multi-constraint scheduling problem. Return ONLY a valid JSON object mapping each task_id to an integer start_time.\n\nInstance Spec:\n{\n  \"instance_id\": \"bench_tier3_long_2026\",\n  \"tier\": \"tier3_long\",\n  \"max_resource_capacity\": 10,\n  \"horizon\": 26,\n  \"tasks\": [\n    {\n      \"task_id\": \"T0\",\n      \"duration\": 5,\n      \"earliest_start\": 0,\n      \"deadline\": 10,\n      \"resource_demand\": 4,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T9\",\n        \"T17\",\n        \"T18\",\n        \"T19\"\n      ]\n    },\n    {\n      \"task_id\": \"T1\",\n      \"duration\": 2,\n      \"earliest_start\": 0,\n      \"deadline\": 9,\n      \"resource_demand\": 2,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T13\"\n      ]\n    },\n    {\n      \"task_id\": \"T2\",\n      \"duration\": 2,\n      \"earliest_start\": 0,\n      \"deadline\": 5,\n      \"resource_demand\": 2,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T12\",\n        \"T18\",\n        \"T19\"\n      ]\n    },\n    {\n      \"task_id\": \"T3\",\n      \"duration\": 4,\n      \"earliest_start\": 0,\n      \"deadline\": 9,\n      \"resource_demand\": 5,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T13\",\n        \"T19\"\n      ]\n    },\n    {\n      \"task_id\": \"T4\",\n      \"duration\": 5,\n      \"earliest_start\": 0,\n      \"deadline\": 10,\n      \"resource_demand\": 3,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T16\"\n      ]\n    },\n    {\n      \"task_id\": \"T5\",\n      \"duration\": 5,\n      \"earliest_start\": 2,\n      \"deadline\": 12,\n      \"resource_demand\": 5,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T18\"\n      ]\n    },\n    {\n      \"task_id\": \"T6\",\n      \"duration\": 4,\n      \"earliest_start\": 0,\n      \"deadline\": 9,\n      \"resource_demand\": 4,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T7\",\n        \"T12\",\n        \"T16\",\n        \"T18\"\n      ]\n    },\n    {\n      \"task_id\": \"T7\",\n      \"duration\": 5,\n      \"earliest_start\": 2,\n      \"deadline\": 15,\n      \"resource_demand\": 5,\n      \"dependencies\": [\n        \"T3\"\n      ],\n      \"cooldown_with\": [\n        \"T14\",\n        \"T19\"\n      ]\n    },\n    {\n      \"task_id\": \"T8\",\n      \"duration\": 4,\n      \"earliest_start\": 0,\n      \"deadline\": 9,\n      \"resource_demand\": 4,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T10\",\n        \"T16\",\n        \"T18\"\n      ]\n    },\n    {\n      \"task_id\": \"T9\",\n      \"duration\": 5,\n      \"earliest_start\": 6,\n      \"deadline\": 13,\n      \"resource_demand\": 3,\n      \"dependencies\": [\n        \"T1\"\n      ],\n      \"cooldown_with\": [\n        \"T16\",\n        \"T17\"\n      ]\n    },\n    {\n      \"task_id\": \"T10\",\n      \"duration\": 2,\n      \"earliest_start\": 4,\n      \"deadline\": 14,\n      \"resource_demand\": 4,\n      \"dependencies\": [\n        \"T8\"\n      ],\n      \"cooldown_with\": [\n        \"T15\"\n      ]\n    },\n    {\n      \"task_id\": \"T11\",\n      \"duration\": 4,\n      \"earliest_start\": 0,\n      \"deadline\": 8,\n      \"resource_demand\": 5,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T13\",\n        \"T15\",\n        \"T16\",\n        \"T17\"\n      ]\n    },\n    {\n      \"task_id\": \"T12\",\n      \"duration\": 4,\n      \"earliest_start\": 7,\n      \"deadline\": 19,\n      \"resource_demand\": 5,\n      \"dependencies\": [\n        \"T10\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T13\",\n      \"duration\": 5,\n      \"earliest_start\": 5,\n      \"deadline\": 14,\n      \"resource_demand\": 4,\n      \"dependencies\": [\n        \"T1\",\n        \"T8\"\n      ],\n      \"cooldown_with\": [\n        \"T15\",\n        \"T16\"\n      ]\n    },\n    {\n      \"task_id\": \"T14\",\n      \"duration\": 4,\n      \"earliest_start\": 0,\n      \"deadline\": 6,\n      \"resource_demand\": 5,\n      \"dependencies\": [],\n      \"cooldown_with\": [\n        \"T16\"\n      ]\n    },\n    {\n      \"task_id\": \"T15\",\n      \"duration\": 4,\n      \"earliest_start\": 10,\n      \"deadline\": 21,\n      \"resource_demand\": 3,\n      \"dependencies\": [\n        \"T6\",\n        \"T9\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T16\",\n      \"duration\": 5,\n      \"earliest_start\": 12,\n      \"deadline\": 25,\n      \"resource_demand\": 2,\n      \"dependencies\": [\n        \"T4\",\n        \"T8\",\n        \"T12\",\n        \"T10\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T17\",\n      \"duration\": 2,\n      \"earliest_start\": 10,\n      \"deadline\": 19,\n      \"resource_demand\": 4,\n      \"dependencies\": [\n        \"T11\",\n        \"T9\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T18\",\n      \"duration\": 5,\n      \"earliest_start\": 14,\n      \"deadline\": 22,\n      \"resource_demand\": 5,\n      \"dependencies\": [\n        \"T17\"\n      ],\n      \"cooldown_with\": []\n    },\n    {\n      \"task_id\": \"T19\",\n      \"duration\": 5,\n      \"earliest_start\": 10,\n      \"deadline\": 21,\n      \"resource_demand\": 2,\n      \"dependencies\": [\n        \"T10\"\n      ],\n      \"cooldown_with\": []\n    }\n  ]\n}"
+  }
+}
